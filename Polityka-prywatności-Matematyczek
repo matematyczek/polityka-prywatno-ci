@@ -1,0 +1,156 @@
+# Polityka prywatności aplikacji Matematyczek
+
+Data ostatniej aktualizacji: 24.03.2026
+
+## 1. Informacje ogólne
+
+Niniejsza polityka prywatności opisuje zasady przetwarzania danych osobowych użytkowników aplikacji mobilnej oraz webowej „Matematyczek” (dalej: „Aplikacja”).
+
+Administratorem danych osobowych jest:
+
+Krzysztof Klockowski maxi-soft.pl
+NIP: PL6462512074 
+Kontakt: kontakt@matematyczek.pl
+
+---
+
+## 2. Zakres zbieranych danych
+
+W zależności od sposobu korzystania z Aplikacji możemy przetwarzać następujące dane:
+
+### 2.1 Dane podawane przez użytkownika
+- adres e-mail
+- login / nazwa użytkownika
+- dane podane w formularzach (np. podczas rejestracji)
+
+### 2.2 Dane techniczne i urządzenia
+- adres IP
+- typ urządzenia
+- system operacyjny
+- identyfikatory urządzenia (jeśli wymagane przez system)
+- dane przeglądarki
+
+### 2.3 Dane związane z korzystaniem z aplikacji
+- aktywność w aplikacji (np. korzystanie z tablicy matematycznej)
+- zapisane treści (np. zadania, notatki, rysunki)
+- historia interakcji
+
+### 2.4 Dane audio (opcjonalnie)
+Jeżeli użytkownik korzysta z funkcji głosowych:
+- nagrania głosu mogą być przetwarzane w celu:
+  - transkrypcji (speech-to-text)
+  - generowania odpowiedzi (AI)
+- dane te mogą być przetwarzane przez zewnętrznych dostawców (np. OpenAI, ElevenLabs)
+
+---
+
+## 3. Cele przetwarzania danych
+
+Dane przetwarzane są w celu:
+
+- świadczenia usług aplikacji
+- umożliwienia logowania i zarządzania kontem
+- zapisu postępów użytkownika
+- komunikacji z użytkownikiem
+- poprawy jakości usług (analiza, debugowanie)
+- zapewnienia bezpieczeństwa (np. wykrywanie nadużyć)
+
+Podstawą prawną przetwarzania danych jest:
+- wykonanie umowy (art. 6 ust. 1 lit. b RODO)
+- prawnie uzasadniony interes (art. 6 ust. 1 lit. f RODO)
+- zgoda użytkownika (art. 6 ust. 1 lit. a RODO) – w przypadku funkcji opcjonalnych
+
+---
+
+## 4. Udostępnianie danych
+
+Dane mogą być przekazywane:
+
+### 4.1 Dostawcom usług technologicznych
+- hosting (np. serwery VPS)
+- dostawcy AI (np. OpenAI, ElevenLabs)
+- usługi analityczne (jeśli wdrożone)
+
+### 4.2 Organom publicznym
+Jeśli wymagają tego przepisy prawa.
+
+---
+
+## 5. Przechowywanie danych
+
+Dane przechowywane są:
+- przez okres korzystania z konta
+- do momentu usunięcia konta przez użytkownika
+- przez okres wymagany przepisami prawa
+
+---
+
+## 6. Prawa użytkownika
+
+Użytkownik ma prawo do:
+- dostępu do swoich danych
+- sprostowania danych
+- usunięcia danych („prawo do bycia zapomnianym”)
+- ograniczenia przetwarzania
+- przenoszenia danych
+- wniesienia sprzeciwu
+
+W celu realizacji praw należy skontaktować się z administratorem.
+
+---
+
+## 7. Bezpieczeństwo danych
+
+Stosujemy odpowiednie środki techniczne i organizacyjne, w tym:
+- szyfrowanie transmisji (HTTPS)
+- autoryzację (JWT / tokeny)
+- kontrolę dostępu
+- zabezpieczenia serwerów
+
+---
+
+## 8. Pliki cookies i technologie śledzące
+
+Aplikacja może wykorzystywać:
+- cookies (w wersji web)
+- lokalne przechowywanie danych (local storage)
+
+Służą one do:
+- utrzymania sesji użytkownika
+- poprawy działania aplikacji
+
+---
+
+## 9. Usługi zewnętrzne
+
+Aplikacja może korzystać z usług:
+- OpenAI (AI)
+- ElevenLabs (synteza mowy)
+- inne usługi technologiczne
+
+Usługi te mogą przetwarzać dane zgodnie ze swoimi politykami prywatności.
+
+---
+
+## 10. Zmiany polityki prywatności
+
+Zastrzegamy sobie prawo do aktualizacji polityki prywatności.  
+Zmiany będą publikowane w aplikacji lub na stronie internetowej.
+
+---
+
+## 11. Kontakt
+
+W sprawach dotyczących danych osobowych prosimy o kontakt:
+
+📧 kontakt@matematyczek.pl
+
+---
+
+## 12. Informacja dla użytkowników Google Play
+
+Aplikacja:
+- może zbierać dane osobowe
+- może przetwarzać dane audio (opcjonalnie)
+- nie sprzedaje danych użytkowników
+- wykorzystuje dane wyłącznie do działania aplikacji
